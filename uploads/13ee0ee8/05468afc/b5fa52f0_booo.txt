@@ -1,0 +1,16 @@
+Prima di riprovare l'app, dobbiamo liberare i file bloccati:
+1.
+Chiudi Android Studio.
+2.
+Vai nella cartella del progetto D:\TesterAndroid.
+3.
+Elimina manualmente queste cartelle (se esistono):
+◦
+shared/build
+◦
+desktopApp/build
+◦
+.gradle (nella root del progetto)
+4.
+Riavvia Android Studio e lascia finire la sincronizzazione.
+Procedo con l'aggiornamento dei file.
